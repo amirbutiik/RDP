@@ -10,7 +10,7 @@ on:
 
 jobs:
   secure-rdp:
-    runs-on: macos-26-latest
+    runs-on: macos-latest
     timeout-minutes: 43200  # Increased to 30 days max
 
     steps:
